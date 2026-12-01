@@ -1,0 +1,1 @@
+alert("welcme to amazon");
